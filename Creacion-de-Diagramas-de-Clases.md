@@ -18,5 +18,8 @@ De mismo modo se ubican unas flechas que son la relación de cada clase con la s
 
 # Finalidad de los Diagramas de Clases
 
+* Presenta las clases del sistema con sus relaciones estructurales y de herencia.
 * Brindar a arquitectos de sistemas, ingenieros y desarrolladores de software las herramientas para el análisis, el diseño y la implementación de sistemas basados en software, así como para el modelado de procesos de negocios y similares.
 * Hacer progresar el estado de la industria permitiendo la interoperabilidad de herramientas de modelado visual de objetos. No obstante, para habilitar un intercambio significativo de información de modelos entre herramientas, se requiere de un acuerdo con respecto a la semántica y notación.
+* El diagrama de clases incluye mucha más información como la relación entre un objeto y otro, la herencia de propiedades de otro objeto, conjuntos de operaciones/propiedades que son implementadas para una interfaz gráfica.
+* El diagrama de clases puede tener como ejemplo: una clase que seria un objeto o persona misma en la cual se especifica cada acción y especificación.
