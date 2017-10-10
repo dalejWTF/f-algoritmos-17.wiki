@@ -12,5 +12,11 @@ En nuestro caso al usar NetBeans contamos con una herramienta llamada EasyUML la
 
 
 ![](https://github.com/dalejWTF/f-algoritmos-17/blob/master/uml.png)
+
 En el siguiente ejemplo podemos darnos cuenta que contamos con 4 clases, en el recuadro de abajo se coloca los atributos de cada una de ellas y en el ultimo los métodos que tendrán cada clase.
 De mismo modo se ubican unas flechas que son la relación de cada clase con la siguiente.
+
+# Finalidad de los Diagramas de Clases
+
+* Brindar a arquitectos de sistemas, ingenieros y desarrolladores de software las herramientas para el análisis, el diseño y la implementación de sistemas basados en software, así como para el modelado de procesos de negocios y similares.
+* Hacer progresar el estado de la industria permitiendo la interoperabilidad de herramientas de modelado visual de objetos. No obstante, para habilitar un intercambio significativo de información de modelos entre herramientas, se requiere de un acuerdo con respecto a la semántica y notación.
